@@ -1,0 +1,806 @@
+[
+  {
+    "section": "Vocabulary",
+    "title": "Everyday English",
+    "instruction": "Choose the correct word.",
+    "items": [
+      {
+        "q": "I usually ___ my bed before I leave for school.",
+        "options": [
+          "do",
+          "make"
+        ],
+        "answer": "make",
+        "why": "Заправить кровать — make the bed."
+      },
+      {
+        "q": "We had to run to ___ the last bus home.",
+        "options": [
+          "catch",
+          "take off"
+        ],
+        "answer": "catch",
+        "why": "Catch the bus означает «успеть на автобус»."
+      },
+      {
+        "q": "Can you ___ me your camera until Friday?",
+        "options": [
+          "borrow",
+          "lend"
+        ],
+        "answer": "lend",
+        "why": "Lend me — дай мне на время. Borrow — взять на время у кого-то."
+      },
+      {
+        "q": "We usually ___ cycling along the river on Sundays.",
+        "options": [
+          "go",
+          "play"
+        ],
+        "answer": "go",
+        "why": "Со словом cycling употребляем go."
+      },
+      {
+        "q": "The plates are dry now. Please put them ___ in the cupboard.",
+        "options": [
+          "off",
+          "away"
+        ],
+        "answer": "away",
+        "why": "Put away — убрать вещи на место."
+      },
+      {
+        "q": "Could you ___ a photo of us in front of the castle?",
+        "options": [
+          "take",
+          "make"
+        ],
+        "answer": "take",
+        "why": "Сделать фотографию — take a photo."
+      },
+      {
+        "q": "I need to ___ my homework before the match starts.",
+        "options": [
+          "make",
+          "do"
+        ],
+        "answer": "do",
+        "why": "Выполнять домашнее задание — do homework."
+      }
+    ]
+  },
+  {
+    "section": "Vocabulary",
+    "title": "What is it?",
+    "instruction": "Match the definitions to the words. Use each word once.",
+    "items": [
+      {
+        "q": "A room directly under the roof.",
+        "options": [
+          "wrist",
+          "tram",
+          "wardrobe",
+          "attic",
+          "platform",
+          "receipt"
+        ],
+        "answer": "attic",
+        "source": "2.1",
+        "why": "Комната под самой крышей — attic, чердак."
+      },
+      {
+        "q": "A piece of paper that shows what you bought and how much you paid.",
+        "options": [
+          "wrist",
+          "tram",
+          "wardrobe",
+          "attic",
+          "platform",
+          "receipt"
+        ],
+        "answer": "receipt",
+        "why": "В чеке (receipt) указаны покупки и сумма."
+      },
+      {
+        "q": "The part of a station where you stand as you wait to get on a train.",
+        "options": [
+          "wrist",
+          "tram",
+          "wardrobe",
+          "attic",
+          "platform",
+          "receipt"
+        ],
+        "answer": "platform",
+        "why": "Место для посадки на поезд — platform, перрон."
+      },
+      {
+        "q": "A part of your body between your hand and arm.",
+        "options": [
+          "wrist",
+          "tram",
+          "wardrobe",
+          "attic",
+          "platform",
+          "receipt"
+        ],
+        "answer": "wrist",
+        "source": "2.4",
+        "why": "Между кистью и предплечьем находится запястье — wrist."
+      },
+      {
+        "q": "A vehicle that runs on rails in a street.",
+        "options": [
+          "wrist",
+          "tram",
+          "wardrobe",
+          "attic",
+          "platform",
+          "receipt"
+        ],
+        "answer": "tram",
+        "source": "2.5",
+        "why": "По рельсам на улице ходит трамвай — tram."
+      },
+      {
+        "q": "Furniture for keeping clothes.",
+        "options": [
+          "wrist",
+          "tram",
+          "wardrobe",
+          "attic",
+          "platform",
+          "receipt"
+        ],
+        "answer": "wardrobe",
+        "source": "2.6",
+        "why": "Шкаф для одежды — wardrobe."
+      }
+    ]
+  },
+  {
+    "section": "Vocabulary",
+    "title": "The right word",
+    "instruction": "Complete each sentence with one word from the box. Use each word once.",
+    "passage": "ankle · badminton · luggage · miss · return · souvenir · sweep",
+    "items": [
+      {
+        "q": "We had two suitcases and three bags, so we needed a trolley for our ___.",
+        "answer": "luggage",
+        "why": "Все чемоданы и сумки вместе — luggage, багаж."
+      },
+      {
+        "q": "We need to hurry or we’ll ___ the start of the show.",
+        "answer": "miss",
+        "why": "Miss the start — пропустить начало."
+      },
+      {
+        "q": "My favourite sport is ___. I play with a racket and a shuttlecock.",
+        "answer": "badminton",
+        "source": "3.3",
+        "why": "Shuttlecock — волан. С ним играют в бадминтон."
+      },
+      {
+        "q": "Please ___ the floor with a broom.",
+        "answer": "sweep",
+        "source": "3.4",
+        "why": "Метлой (broom) подметают пол — sweep the floor."
+      },
+      {
+        "q": "I bought a ___ to remember my trip.",
+        "answer": "souvenir",
+        "source": "3.5",
+        "why": "Вещь на память о поездке — souvenir."
+      },
+      {
+        "q": "I can’t wear these boots. They hurt my ___ just above my foot.",
+        "answer": "ankle",
+        "why": "Сразу над стопой находится щиколотка — ankle."
+      },
+      {
+        "q": "We’re coming back by train too, so let’s buy a ___ ticket.",
+        "answer": "return",
+        "why": "Билет туда и обратно — a return ticket."
+      }
+    ]
+  },
+  {
+    "section": "Grammar",
+    "title": "4 · A day at the studio",
+    "instruction": "Choose the correct alternative.",
+    "items": [
+      {
+        "q": "Mia usually ___ to the studio, but today she’s taking the bus.",
+        "options": [
+          "is cycling",
+          "cycles"
+        ],
+        "answer": "cycles",
+        "why": "Usually указывает на привычку. С Mia у глагола в Present Simple появляется -s."
+      },
+      {
+        "q": "Why ___ those people waiting outside the cinema?",
+        "options": [
+          "are",
+          "do"
+        ],
+        "answer": "are",
+        "why": "Для вопроса в Present Continuous перед подлежащим во множественном числе нужно are."
+      },
+      {
+        "q": "My brother ___ the ending of this film, so please don’t tell him!",
+        "options": [
+          "isn’t knowing",
+          "doesn’t know"
+        ],
+        "answer": "doesn’t know",
+        "why": "Know обозначает состояние. Для отрицания с my brother нужно doesn’t know."
+      },
+      {
+        "q": "The actors often wear costumes, but right now they ___ their own clothes.",
+        "options": [
+          "wear",
+          "are wearing"
+        ],
+        "answer": "are wearing",
+        "why": "Right now указывает на то, что происходит в этот момент."
+      },
+      {
+        "q": "How often ___ your sister help with the school film club?",
+        "options": [
+          "does",
+          "is"
+        ],
+        "answer": "does",
+        "why": "How often спрашивает о привычке. С your sister и начальной формой help нужен does."
+      },
+      {
+        "q": "Listen! The music ___ louder and louder.",
+        "options": [
+          "gets",
+          "is getting"
+        ],
+        "answer": "is getting",
+        "why": "Звук меняется прямо сейчас, поэтому подходит Present Continuous."
+      }
+    ]
+  },
+  {
+    "section": "Grammar",
+    "title": "5 · Looking back",
+    "instruction": "Complete each sentence with the past simple. Type only the missing words.",
+    "items": [
+      {
+        "q": "Last Friday, the last bus ___ (leave) ten minutes early.",
+        "answer": "left",
+        "why": "Прошедшая форма неправильного глагола leave — left."
+      },
+      {
+        "q": "My friends ___ (not be) at the station when I arrived.",
+        "answer": "weren’t",
+        "accept": [
+          "were not",
+          "weren't"
+        ],
+        "why": "С подлежащим во множественном числе отрицание от be в прошлом — were not."
+      },
+      {
+        "q": "Where ___ (you / go) last summer?",
+        "answer": "did you go",
+        "why": "В вопросе о прошлом ставим did перед you, затем начальную форму go.",
+        "source": "5.3"
+      },
+      {
+        "q": "I ___ (not hear) my phone because the street was so noisy.",
+        "answer": "didn’t hear",
+        "accept": [
+          "did not hear",
+          "didn't hear"
+        ],
+        "why": "После didn’t используется начальная форма hear."
+      },
+      {
+        "q": "How much ___ (the tickets / cost) yesterday?",
+        "answer": "did the tickets cost",
+        "why": "После how much нужны did, подлежащее the tickets и начальная форма cost."
+      },
+      {
+        "q": "A taxi ___ (stop) across the street a moment later.",
+        "answer": "stopped",
+        "why": "Перед окончанием -ed в односложном stop удваивается p."
+      },
+      {
+        "q": "Luckily, a neighbour ___ (give) us a lift home that night.",
+        "answer": "gave",
+        "why": "Прошедшая форма give — gave. Give someone a lift значит «подвезти кого-то»."
+      }
+    ]
+  },
+  {
+    "section": "Grammar",
+    "title": "6 · Mini-dialogues",
+    "instruction": "Complete the mini-dialogues. Use each option once.",
+    "items": [
+      {
+        "q": "A: ___ you play tennis?\nB: Yes, I can.",
+        "options": [
+          "can",
+          "can’t",
+          "couldn’t",
+          "don’t have to",
+          "have to",
+          "mustn’t"
+        ],
+        "answer": "can",
+        "why": "Краткий ответ Yes, I can подсказывает начало вопроса Can you…?",
+        "source": "6.1"
+      },
+      {
+        "q": "A: Could you swim at three?\nB: No, I ___.",
+        "options": [
+          "can",
+          "can’t",
+          "couldn’t",
+          "don’t have to",
+          "have to",
+          "mustn’t"
+        ],
+        "answer": "couldn’t",
+        "why": "Вопрос о прошлом начинается с Could, поэтому отрицательный ответ — I couldn’t.",
+        "source": "6.2"
+      },
+      {
+        "q": "A: Is a uniform necessary?\nB: Yes, we ___ wear one.",
+        "options": [
+          "can",
+          "can’t",
+          "couldn’t",
+          "don’t have to",
+          "have to",
+          "mustn’t"
+        ],
+        "answer": "have to",
+        "why": "Форма обязательна, поэтому подходит have to.",
+        "source": "6.3"
+      },
+      {
+        "q": "A: Is homework necessary today?\nB: No, you ___ do it.",
+        "options": [
+          "can",
+          "can’t",
+          "couldn’t",
+          "don’t have to",
+          "have to",
+          "mustn’t"
+        ],
+        "answer": "don’t have to",
+        "why": "Don’t have to означает, что делать домашнее задание необязательно.",
+        "source": "6.4"
+      },
+      {
+        "q": "A: Can I eat in the library?\nB: No, you ___ eat here.",
+        "options": [
+          "can",
+          "can’t",
+          "couldn’t",
+          "don’t have to",
+          "have to",
+          "mustn’t"
+        ],
+        "answer": "mustn’t",
+        "why": "Mustn’t выражает запрет. В этом наборе can’t понадобится для ответа про ключи, а каждый вариант используется один раз.",
+        "source": "6.5"
+      },
+      {
+        "q": "A: Can you find your keys?\nB: No, I ___ find them.",
+        "options": [
+          "can",
+          "can’t",
+          "couldn’t",
+          "don’t have to",
+          "have to",
+          "mustn’t"
+        ],
+        "answer": "can’t",
+        "why": "Ключи не удаётся найти сейчас. Для этого подходит can’t.",
+        "source": "6.6"
+      }
+    ]
+  },
+  {
+    "section": "Grammar",
+    "title": "7 · Find the mistake",
+    "instruction": "Correct one mistake in each sentence. Rewrite the whole sentence. In 5, rewrite only the first sentence.",
+    "items": [
+      {
+        "q": "She sings very good.",
+        "answer": "She sings very well.",
+        "accept": [
+          "She sings very well"
+        ],
+        "why": "Слово well описывает, как она поёт. Для этого нужно наречие.",
+        "source": "7.1"
+      },
+      {
+        "q": "There are a sofa in the room.",
+        "answer": "There is a sofa in the room.",
+        "accept": [
+          "There is a sofa in the room",
+          "There’s a sofa in the room.",
+          "There's a sofa in the room.",
+          "There’s a sofa in the room",
+          "There's a sofa in the room"
+        ],
+        "why": "A sofa — один предмет, поэтому требуется there is.",
+        "source": "7.2"
+      },
+      {
+        "q": "My birthday is at May.",
+        "answer": "My birthday is in May.",
+        "accept": [
+          "My birthday is in May"
+        ],
+        "why": "Перед названием месяца ставим in.",
+        "source": "7.3"
+      },
+      {
+        "q": "He goes always to school early.",
+        "answer": "He always goes to school early.",
+        "accept": [
+          "He always goes to school early"
+        ],
+        "why": "Наречие частоты always обычно ставится перед смысловым глаголом goes.",
+        "source": "7.4"
+      },
+      {
+        "q": "The cat is between the table. It is directly below it.",
+        "answer": "The cat is under the table.",
+        "accept": [
+          "The cat is under the table",
+          "The cat is below the table.",
+          "The cat is below the table",
+          "The cat is underneath the table.",
+          "The cat is underneath the table",
+          "The cat is beneath the table.",
+          "The cat is beneath the table",
+          "The cat is under the table. It is directly below it."
+        ],
+        "why": "Directly below означает «прямо под». Между двумя предметами было бы between.",
+        "source": "7.5"
+      },
+      {
+        "q": "I didn’t went to the park.",
+        "answer": "I didn’t go to the park.",
+        "accept": [
+          "I didn’t go to the park",
+          "I didn't go to the park.",
+          "I didn't go to the park",
+          "I did not go to the park.",
+          "I did not go to the park"
+        ],
+        "why": "Didn’t уже показывает прошедшее время. После него ставим go.",
+        "source": "7.6"
+      }
+    ]
+  },
+  {
+    "section": "Use of English",
+    "title": "8 · The last photo",
+    "instruction": "Choose A, B or C for each gap.",
+    "passage": "Our class entered a photo competition last month. We had to take a picture of our city (1) ___ night. My friend Jo and I went to a bridge over the river. There (2) ___ only a few people on it when we arrived. Jo usually (3) ___ photos of buildings, but this time she wanted a picture of a boat.\n\nWe waited for an hour, but we (4) ___ see any boats in the dark. Then a yellow light appeared. A little boat was moving very (5) ___ towards us. Jo took a photo, but I (6) ___ my camera out of my bag in time.\n\nToday we’re at the school exhibition. Look! Our teacher (7) ___ Jo a prize for her photo. Next month we’re entering another competition. This time we (8) ___ stay out late because the theme is ‘Breakfast’.",
+    "items": [
+      {
+        "q": "(1) …our city ___ night.",
+        "options": [
+          "in",
+          "on",
+          "at"
+        ],
+        "answer": "at",
+        "why": "Устойчивое выражение at night означает «ночью»."
+      },
+      {
+        "q": "(2) There ___ only a few people…",
+        "options": [
+          "were",
+          "was",
+          "are"
+        ],
+        "answer": "were",
+        "why": "People — множественное число, а when we arrived указывает на прошлое."
+      },
+      {
+        "q": "(3) Jo usually ___ photos…",
+        "options": [
+          "take",
+          "takes",
+          "is taking"
+        ],
+        "answer": "takes",
+        "why": "Usually описывает привычку. В Present Simple с Jo выбираем takes."
+      },
+      {
+        "q": "(4) …we ___ see any boats in the dark.",
+        "options": [
+          "mustn’t",
+          "can’t",
+          "couldn’t"
+        ],
+        "answer": "couldn’t",
+        "why": "В тот вечер им не удавалось увидеть лодки. Невозможность в прошлом передаёт couldn’t."
+      },
+      {
+        "q": "(5) …moving very ___ towards us.",
+        "options": [
+          "quietly",
+          "quiet",
+          "quieter"
+        ],
+        "answer": "quietly",
+        "why": "Нужно наречие, которое описывает, как двигалась лодка."
+      },
+      {
+        "q": "(6) …I ___ my camera out of my bag in time.",
+        "options": [
+          "didn’t got",
+          "didn’t get",
+          "don’t get"
+        ],
+        "answer": "didn’t get",
+        "why": "Рассказ идёт о прошлом. После didn’t ставим get."
+      },
+      {
+        "q": "(7) Our teacher ___ Jo a prize…",
+        "options": [
+          "giving",
+          "give",
+          "is giving"
+        ],
+        "answer": "is giving",
+        "why": "Look! привлекает внимание к тому, что происходит прямо сейчас."
+      },
+      {
+        "q": "(8) This time we ___ stay out late…",
+        "options": [
+          "don’t have to",
+          "mustn’t",
+          "couldn’t"
+        ],
+        "answer": "don’t have to",
+        "why": "Чтобы снять завтрак, нет необходимости задерживаться допоздна. Запрета в тексте нет."
+      }
+    ]
+  },
+  {
+    "title": "Sports Night",
+    "instruction": "Listen to the radio programme. Choose the correct option.",
+    "items": [
+      {
+        "q": "Lily now lives in …",
+        "options": [
+          "Bath",
+          "Bristol"
+        ],
+        "answer": "Bath",
+        "why": "Лили родилась в Бристоле, а прошлым летом переехала в Бат."
+      },
+      {
+        "q": "Lily’s first mountain biking lesson was with …",
+        "options": [
+          "her brother",
+          "her cousin"
+        ],
+        "answer": "her cousin",
+        "why": "Брат отдал ей велосипед, а на первое занятие её взял двоюродный брат или сестра."
+      },
+      {
+        "q": "Lily first competed at the age of …",
+        "options": [
+          "ten",
+          "twelve"
+        ],
+        "answer": "twelve",
+        "why": "В десять лет она вступила в клуб. Первые соревнования были через два года."
+      },
+      {
+        "q": "During the race in Wales, it was …",
+        "options": [
+          "rainy",
+          "sunny"
+        ],
+        "answer": "rainy",
+        "why": "Солнце светило на тренировке в субботу. В воскресенье всю гонку шёл дождь."
+      },
+      {
+        "q": "In Wales, Lily finished …",
+        "options": [
+          "third",
+          "second"
+        ],
+        "answer": "second",
+        "why": "На последней минуте Лили обогнала одну соперницу или соперника и взяла серебро."
+      },
+      {
+        "q": "On school days, Lily now trains …",
+        "options": [
+          "before school",
+          "after school"
+        ],
+        "answer": "before school",
+        "why": "Раньше Лили тренировалась после школы, теперь успевает до первого урока."
+      }
+    ],
+    "audio": "audio/1.mp3",
+    "transcript": "Host: Good evening, and welcome to Sports Night. My guest today is Lily Green, a young mountain bike rider. Lily, do you still live in Bristol?\n\nLily: No, we moved to Bath last summer. I was born in Bristol, in March two thousand and eleven. My grandparents still live there.\n\nHost: Who got you interested in mountain biking? Was it your older brother?\n\nLily: He gave me his old bike, but it was my cousin who took me out for my first lesson. I was eight at the time.\n\nHost: And when did you start racing?\n\nLily: I joined a club when I was ten. Two years later, I entered my first race. It was in a forest near a lake. I came last, but I loved it!\n\nHost: Tell us about the race in Wales last month. Was it hard?\n\nLily: Yes! On Saturday the sun was out, so our practice ride was easy. But the race was on Sunday. It started to rain just before we set off, and it didn't stop until we finished.\n\nHost: How long was the race?\n\nLily: We had to ride fifteen kilometres. The last five were all uphill! I was in third place until the final minute. Then I passed another rider and won silver.\n\nHost: Brilliant! How do you find time to train on school days?\n\nLily: I used to ride after school. Now I get up early and ride before my first lesson. In the evenings I do my homework.\n\nHost: What's next for you?\n\nLily: A trip to Scotland with my team. We're going by train. It's cheaper than flying, and we can take our bikes.\n\nHost: Good luck, Lily, and thanks for joining us!",
+    "section": "Listening"
+  },
+  {
+    "title": "Lily’s story",
+    "instruction": "Listen again. Complete each gap with one or two words or a number.",
+    "items": [
+      {
+        "q": "Lily was born in ___ 2011.",
+        "answer": "March",
+        "accept": [
+          "Mar",
+          "Mar."
+        ],
+        "why": "После названия города Лили называет месяц рождения — март."
+      },
+      {
+        "q": "She was ___ years old when she had her first lesson.",
+        "answer": "8",
+        "accept": [
+          "eight"
+        ],
+        "why": "О первом занятии Лили говорит «I was eight at the time»."
+      },
+      {
+        "q": "Her first race took place in a ___ near a lake.",
+        "answer": "forest",
+        "accept": [],
+        "why": "Трасса проходила в лесу рядом с озером."
+      },
+      {
+        "q": "The full race distance in Wales was ___ kilometres.",
+        "answer": "15",
+        "accept": [
+          "fifteen"
+        ],
+        "why": "Вся трасса — 15 км. Последние пять километров шли в гору."
+      },
+      {
+        "q": "In the evenings she does her ___.",
+        "answer": "homework",
+        "accept": [],
+        "why": "Вечера Лили оставляет для домашних заданий."
+      },
+      {
+        "q": "Her team will travel to Scotland by ___.",
+        "answer": "train",
+        "accept": [
+          "rail"
+        ],
+        "why": "Команда поедет поездом, потому что так дешевле и можно взять велосипеды."
+      }
+    ],
+    "audio": "audio/1.mp3",
+    "transcript": "Host: Good evening, and welcome to Sports Night. My guest today is Lily Green, a young mountain bike rider. Lily, do you still live in Bristol?\n\nLily: No, we moved to Bath last summer. I was born in Bristol, in March two thousand and eleven. My grandparents still live there.\n\nHost: Who got you interested in mountain biking? Was it your older brother?\n\nLily: He gave me his old bike, but it was my cousin who took me out for my first lesson. I was eight at the time.\n\nHost: And when did you start racing?\n\nLily: I joined a club when I was ten. Two years later, I entered my first race. It was in a forest near a lake. I came last, but I loved it!\n\nHost: Tell us about the race in Wales last month. Was it hard?\n\nLily: Yes! On Saturday the sun was out, so our practice ride was easy. But the race was on Sunday. It started to rain just before we set off, and it didn't stop until we finished.\n\nHost: How long was the race?\n\nLily: We had to ride fifteen kilometres. The last five were all uphill! I was in third place until the final minute. Then I passed another rider and won silver.\n\nHost: Brilliant! How do you find time to train on school days?\n\nLily: I used to ride after school. Now I get up early and ride before my first lesson. In the evenings I do my homework.\n\nHost: What's next for you?\n\nLily: A trip to Scotland with my team. We're going by train. It's cheaper than flying, and we can take our bikes.\n\nHost: Good luck, Lily, and thanks for joining us!",
+    "section": "Listening"
+  },
+  {
+    "section": "Reading",
+    "title": "A holiday in the mountains",
+    "instruction": "Read the text. Choose T (True) or F (False).",
+    "passage": "Last August, Mia and her family spent a week in a small village in Switzerland. They travelled by train and stayed in a house near a lake. There were three bedrooms and a large kitchen, but there wasn’t a television. Mia didn’t mind because she had lots of things to do.\n\nEvery morning, Mia helped her dad make breakfast. Her brother Leo usually laid the table. After breakfast, the family went walking or cycling. On Tuesday, they visited a museum in the next town. They went there by bus because it was raining.\n\nOn Thursday, Mia tried sailing for the first time. She couldn’t sail alone, so a teacher helped her. Leo preferred swimming. In the evening, they played board games together.\n\nMia wants to return next summer. She says the village is quiet, and she loves spending time outdoors. Leo wants to visit a big city instead because he likes shopping centres and cinemas.",
+    "items": [
+      {
+        "q": "Mia was unhappy about having no television.",
+        "options": [
+          "T",
+          "F"
+        ],
+        "answer": "F",
+        "why": "Mia didn’t mind означает, что её это не беспокоило."
+      },
+      {
+        "q": "There was a TV in the house.",
+        "options": [
+          "T",
+          "F"
+        ],
+        "answer": "F",
+        "source": "11.2",
+        "why": "В первом абзаце сказано, что телевизора не было."
+      },
+      {
+        "q": "Leo usually laid the table.",
+        "options": [
+          "T",
+          "F"
+        ],
+        "answer": "T",
+        "source": "11.3",
+        "why": "По утрам Миа помогала готовить, а Лео обычно накрывал на стол."
+      },
+      {
+        "q": "They visited a museum on Thursday.",
+        "options": [
+          "T",
+          "F"
+        ],
+        "answer": "F",
+        "source": "11.4",
+        "why": "В музей съездили во вторник. В четверг Миа училась ходить под парусом."
+      },
+      {
+        "q": "Mia had a sailing lesson.",
+        "options": [
+          "T",
+          "F"
+        ],
+        "answer": "T",
+        "source": "11.5",
+        "why": "Миа впервые попробовала ходить под парусом с преподавателем."
+      }
+    ]
+  },
+  {
+    "section": "Reading",
+    "title": "The last ferry",
+    "instruction": "Read the text and choose the correct answer.",
+    "passage": "On Saturday, Nina and her cousin Sam took the first ferry to Green Island. They wanted to hire bikes, but the bike shop was closed until midday. Instead of waiting, they walked to the lighthouse. The walk took an hour, twice as long as the ride home from school usually takes Nina.\n\nAt the lighthouse, Sam wanted a sandwich. The café was open, but he’d left his wallet on the kitchen table at home. Luckily, Nina had packed enough food for two. They ate on a bench outside.\n\nAfter lunch, they hired bikes and rode to the beach. A sign by the bike shop said the last ferry left at six, but the woman at the shop told them that was the summer timetable. In October it left an hour earlier. They got back to the harbour at ten to five, just in time.\n\nOn the way home, Nina said, ‘Next time I’ll check the ferry times before we leave.’ Sam laughed. ‘And I’ll check my pockets!’",
+    "items": [
+      {
+        "q": "Why did they go to the lighthouse on foot?",
+        "options": [
+          "The ferry was late.",
+          "They couldn’t hire bikes yet.",
+          "The bikes cost too much."
+        ],
+        "answer": "They couldn’t hire bikes yet.",
+        "why": "Прокат открывался только в полдень, а ребята решили не ждать."
+      },
+      {
+        "q": "How long does Nina usually take to ride home from school?",
+        "options": [
+          "Half an hour",
+          "One hour",
+          "Two hours"
+        ],
+        "answer": "Half an hour",
+        "why": "Часовая прогулка заняла вдвое больше времени, чем обычная поездка домой. Значит, поездка длится полчаса."
+      },
+      {
+        "q": "Where did their lunch come from?",
+        "options": [
+          "The café at the lighthouse",
+          "A shop near the beach",
+          "Nina’s bag of food"
+        ],
+        "answer": "Nina’s bag of food",
+        "why": "Нина взяла еду на двоих, поэтому покупать обед не пришлось."
+      },
+      {
+        "q": "How much time did they have before the last ferry left?",
+        "options": [
+          "Ten minutes",
+          "One hour",
+          "One hour and ten minutes"
+        ],
+        "answer": "Ten minutes",
+        "why": "В октябре паром уходит в 17:00. Ребята вернулись в 16:50."
+      },
+      {
+        "q": "What does Sam want to remember next time?",
+        "options": [
+          "To read the summer timetable",
+          "To bring his wallet",
+          "To pack food for Nina"
+        ],
+        "answer": "To bring his wallet",
+        "why": "Сэм забыл кошелёк на кухне, поэтому в следующий раз собирается проверить карманы."
+      }
+    ]
+  }
+]
